@@ -16,6 +16,8 @@ export const ARTICLE_SLUGS = [
   "the-coinbase-super-bowl-qr-code",
   "crypto-traffic-how-to-attract-the-right-audience-and-measure-acquisition",
   "attribution-in-crypto-marketing-how-to-identify-which-channels-bring-results",
+  "what-marketing-tools-should-crypto-projects-use",
+  "what-marketing-kpis-should-crypto-projects-track-in-2027",
 ];
 
 export function isArticleSlug(slug) {

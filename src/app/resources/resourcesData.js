@@ -38,6 +38,16 @@ export const RESOURCES_FEATURED = {
 
 export const RESOURCES_NEW = [
   {
+    title: "What Marketing KPIs Should Crypto Projects Track in 2027?",
+    image: "article-new-marketing-kpis.png",
+    slug: "what-marketing-kpis-should-crypto-projects-track-in-2027",
+  },
+  {
+    title: "What Marketing Tools Should Crypto Projects Use?",
+    image: "article-new-marketing-tools.png",
+    slug: "what-marketing-tools-should-crypto-projects-use",
+  },
+  {
     title: "Attribution in Crypto Marketing: How to Identify Which Channels Bring Results",
     image: "article-new-attribution-channels.png",
     slug: "attribution-in-crypto-marketing-how-to-identify-which-channels-bring-results",
