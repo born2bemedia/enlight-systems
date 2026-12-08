@@ -18,6 +18,8 @@ export const ARTICLE_SLUGS = [
   "attribution-in-crypto-marketing-how-to-identify-which-channels-bring-results",
   "what-marketing-tools-should-crypto-projects-use",
   "what-marketing-kpis-should-crypto-projects-track-in-2027",
+  "crypto-marketing-budgets-in-2027-how-to-allocate-spending-based-on-performance",
+  "from-data-overload-to-clear-decisions-how-crypto-teams-can-build-a-better-reporting-process-in-2027",
 ];
 
 export function isArticleSlug(slug) {

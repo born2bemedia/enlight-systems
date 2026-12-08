@@ -38,6 +38,18 @@ export const RESOURCES_FEATURED = {
 
 export const RESOURCES_NEW = [
   {
+    title:
+      "From Data Overload to Clear Decisions: How Crypto Teams Can Build a Better Reporting Process in 2027",
+    image: "article-new-reporting-process.png",
+    slug: "from-data-overload-to-clear-decisions-how-crypto-teams-can-build-a-better-reporting-process-in-2027",
+  },
+  {
+    title:
+      "Crypto Marketing Budgets in 2027: How to Allocate Spending Based on Performance",
+    image: "article-new-marketing-budgets.png",
+    slug: "crypto-marketing-budgets-in-2027-how-to-allocate-spending-based-on-performance",
+  },
+  {
     title: "What Marketing KPIs Should Crypto Projects Track in 2027?",
     image: "article-new-marketing-kpis.png",
     slug: "what-marketing-kpis-should-crypto-projects-track-in-2027",
